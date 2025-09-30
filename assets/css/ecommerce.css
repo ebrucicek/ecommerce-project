@@ -179,10 +179,12 @@ header {
   display: flex;
   align-items: center;
   gap: 64px;
+  background-color: #fafafb;
+  border-radius: 6px;
 }
 
 .hero-product-section-text {
-  background-color: #FAFAFB;
+  margin-left: 97px;
 }
 
 .hero-product-section-content img {
@@ -193,6 +195,7 @@ header {
 .hero-product-section-text h4 {
   font-size: 30px;
   margin-bottom: 8px;
+  line-height: 37px;
 }
 
 .hero-product-section-text p {
@@ -319,7 +322,7 @@ footer hr {
   gap: 24px;
 }
 
-.footer-link ul{
+.footer-link ul {
   width: 149px;
 }
 
